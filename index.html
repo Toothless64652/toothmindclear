@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MindClear | Guided Breathing</title>
+    <meta
+      name="description"
+      content="MindClear offers calming animated breathing exercises with optional ambient sound."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <h1>MindClear</h1>
+        <p>Find your rhythm with gentle breathing guidance.</p>
+      </header>
+
+      <section class="visualizer">
+        <div class="breath-circle" id="breathCircle">
+          <div class="cue" id="cueText">Ready</div>
+        </div>
+      </section>
+
+      <section class="controls">
+        <div class="control-group">
+          <label for="modeSelect">Breathing mode</label>
+          <select id="modeSelect">
+            <option value="calm">Calm (4-7-8)</option>
+            <option value="focus">Focus (Box)</option>
+          </select>
+        </div>
+
+        <div class="control-group buttons">
+          <button class="btn primary" id="startButton" type="button">Start</button>
+          <button class="btn ghost" id="resetButton" type="button">Reset</button>
+          <button class="btn ghost" id="soundButton" type="button">Sound Off</button>
+        </div>
+      </section>
+
+      <section class="meta">
+        <p>Total sessions completed: <span id="sessionCount">0</span></p>
+        <p id="statusText">Press start to begin.</p>
+      </section>
+    </main>
+
+    <audio
+      id="ambientAudio"
+      src="https://cdn.pixabay.com/download/audio/2021/10/06/audio_a2e0184584.mp3?filename=calm-waves-110549.mp3"
+      loop
+      preload="auto"
+    ></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
